@@ -32,6 +32,7 @@ papers:
   Hostert:2026nor:
     roles: [wrote]
     details: Built the simulations and performed the analyses
+    status: preprint
     themes: [neutrino]
 
   Meighen-Berger:2026yls:
