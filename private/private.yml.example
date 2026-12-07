@@ -5,6 +5,9 @@
 phone: "+1 ..."
 # Optional. Leave it out where a CV usually has none, as in the US.
 nationality: Austrian / USA
+# Optional: replaces `collaborations` of data/profile.yml in the private CV, for a
+# membership that is not public yet.
+collaborations: "**Member.** ... **Former member.** ..."
 references:
   - {name: "Prof. ...", institution: "...", email: "..."}
 # Optional: papers not yet on arXiv, shown as "In preparation" after the publications.
