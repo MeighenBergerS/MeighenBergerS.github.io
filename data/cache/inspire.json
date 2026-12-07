@@ -35,6 +35,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "journal_volume": "114",
@@ -48,7 +49,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "Meighen-Berger:2026vey"
   ],
@@ -220,6 +220,7 @@
  },
  {
   "citation_count_without_self_citations": 7,
+  "citation_count": 11,
   "publication_info": [
    {
     "journal_volume": "113",
@@ -233,7 +234,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 11,
   "texkeys": [
    "Meighen-Berger:2025hrq"
   ],
@@ -278,6 +278,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "21",
@@ -290,7 +291,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "Orsoe:2025yru"
   ],
@@ -342,6 +342,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2025",
@@ -357,7 +358,6 @@
     "cnum": "C25-07-14.11"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "Lazar:2025nps"
   ],
@@ -393,6 +393,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 5,
   "publication_info": [
    {
     "pubinfo_freetext": "JCAP10(2025)093",
@@ -411,7 +412,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "Bhattacharjee:2025iip"
   ],
@@ -499,6 +499,7 @@
  },
  {
   "citation_count_without_self_citations": 11,
+  "citation_count": 11,
   "publication_info": [
    {
     "journal_volume": "112",
@@ -513,7 +514,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 11,
   "texkeys": [
    "Robles:2024tdh"
   ],
@@ -567,7 +567,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 11,
+  "citation_count_without_self_citations": 12,
+  "citation_count": 15,
   "publication_info": [
    {
     "journal_volume": "135",
@@ -581,7 +582,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 14,
   "texkeys": [
    "Meighen-Berger:2024xbx"
   ],
@@ -631,6 +631,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 51,
   "publication_info": [
    {
     "journal_volume": "18",
@@ -645,7 +646,6 @@
     "journal_title": "The Cryosphere"
    }
   ],
-  "citation_count": 51,
   "texkeys": [
    "IceCube:2024qxf"
   ],
@@ -677,6 +677,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 11,
   "publication_info": [
    {
     "journal_volume": "109",
@@ -690,7 +691,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 11,
   "texkeys": [
    "Meighen-Berger:2023xpr"
   ],
@@ -742,6 +742,7 @@
  },
  {
   "citation_count_without_self_citations": 303,
+  "citation_count": 523,
   "publication_info": [
    {
     "journal_volume": "380",
@@ -758,7 +759,6 @@
     "journal_title": "Science"
    }
   ],
-  "citation_count": 523,
   "texkeys": [
    "IceCube:2023ame",
    "Abbasi:2023bvn"
@@ -812,6 +812,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 19,
   "publication_info": [
    {
     "journal_volume": "304",
@@ -824,7 +825,6 @@
     "journal_title": "Comput.Phys.Commun."
    }
   ],
-  "citation_count": 19,
   "texkeys": [
    "Lazar:2023rol"
   ],
@@ -879,6 +879,7 @@
  },
  {
   "citation_count_without_self_citations": 13,
+  "citation_count": 34,
   "publication_info": [
    {
     "journal_volume": "959",
@@ -905,7 +906,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 34,
   "texkeys": [
    "IceCube:2023atb",
    "Abbasi:2023bfo"
@@ -967,6 +967,7 @@
  },
  {
   "citation_count_without_self_citations": 87,
+  "citation_count": 111,
   "publication_info": [
    {
     "journal_volume": "108",
@@ -980,7 +981,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 111,
   "texkeys": [
    "IceCube:2023ies"
   ],
@@ -1028,6 +1028,7 @@
  },
  {
   "citation_count_without_self_citations": 9,
+  "citation_count": 23,
   "publication_info": [
    {
     "journal_volume": "83",
@@ -1041,7 +1042,6 @@
     "journal_title": "Eur.Phys.J.C"
    }
   ],
-  "citation_count": 23,
   "texkeys": [
    "IceCube:2023qem",
    "Abbasi:2023cun"
@@ -1093,6 +1093,7 @@
  },
  {
   "citation_count_without_self_citations": 32,
+  "citation_count": 52,
   "publication_info": [
    {
     "journal_volume": "949",
@@ -1106,7 +1107,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 52,
   "texkeys": [
    "IceCube:2023esf",
    "Abbasi:2023enx"
@@ -1158,6 +1158,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "02",
@@ -1170,7 +1171,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "Desai:2023zsb"
   ],
@@ -1219,6 +1219,7 @@
  },
  {
   "citation_count_without_self_citations": 52,
+  "citation_count": 86,
   "publication_info": [
    {
     "journal_volume": "946",
@@ -1254,7 +1255,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 86,
   "texkeys": [
    "IceCube:2023rhf",
    "Abbasi:2023xhh"
@@ -1318,6 +1318,7 @@
  },
  {
   "citation_count_without_self_citations": 6,
+  "citation_count": 30,
   "publication_info": [
    {
     "journal_volume": "18",
@@ -1330,7 +1331,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 30,
   "texkeys": [
    "IceCube:2022mng",
    "Abbasi:2022yxy"
@@ -1383,6 +1383,7 @@
  },
  {
   "citation_count_without_self_citations": 12,
+  "citation_count": 14,
   "publication_info": [
    {
     "journal_volume": "946",
@@ -1396,7 +1397,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 14,
   "texkeys": [
    "IceCube:2022mjy",
    "Abbasi:2022kjq"
@@ -1449,6 +1449,7 @@
  },
  {
   "citation_count_without_self_citations": 7,
+  "citation_count": 33,
   "publication_info": [
    {
     "journal_volume": "953",
@@ -1475,7 +1476,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 33,
   "texkeys": [
    "IceCube:2022lnv",
    "Abbasi:2022zru"
@@ -1531,6 +1531,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ECRS",
@@ -1547,7 +1548,6 @@
     "cnum": "C22-07-25.4"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2022aqx",
    "Koundal:2022tsq"
@@ -1596,6 +1596,7 @@
  },
  {
   "citation_count_without_self_citations": 9,
+  "citation_count": 17,
   "publication_info": [
    {
     "journal_volume": "945",
@@ -1609,7 +1610,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 17,
   "texkeys": [
    "IceCube:2022heu",
    "Abbasi:2022hra"
@@ -1660,7 +1660,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 503,
+  "citation_count_without_self_citations": 504,
+  "citation_count": 796,
   "publication_info": [
    {
     "journal_volume": "378",
@@ -1675,7 +1676,6 @@
     "journal_title": "Science"
    }
   ],
-  "citation_count": 795,
   "texkeys": [
    "IceCube:2022der"
   ],
@@ -1736,6 +1736,7 @@
  },
  {
   "citation_count_without_self_citations": 11,
+  "citation_count": 26,
   "publication_info": [
    {
     "journal_volume": "951",
@@ -1749,7 +1750,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 26,
   "texkeys": [
    "IceCube:2022ham",
    "IceCubeCollaboration:2022fxl",
@@ -1802,6 +1802,7 @@
  },
  {
   "citation_count_without_self_citations": 31,
+  "citation_count": 73,
   "publication_info": [
    {
     "journal_volume": "17",
@@ -1814,7 +1815,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 73,
   "texkeys": [
    "Abbasi:2022ypr",
    "IceCube:2022njh",
@@ -1863,6 +1863,7 @@
  },
  {
   "citation_count_without_self_citations": 29,
+  "citation_count": 62,
   "publication_info": [
    {
     "journal_volume": "944",
@@ -1876,7 +1877,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 62,
   "texkeys": [
    "IceCube:2022mma",
    "Abbasi:2022rbd",
@@ -1930,6 +1930,7 @@
  },
  {
   "citation_count_without_self_citations": 27,
+  "citation_count": 45,
   "publication_info": [
    {
     "journal_volume": "938",
@@ -1943,7 +1944,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 45,
   "texkeys": [
    "Abbasi:2022uox",
    "IceCube:2022zbd",
@@ -1988,6 +1988,7 @@
  },
  {
   "citation_count_without_self_citations": 17,
+  "citation_count": 23,
   "publication_info": [
    {
     "journal_volume": "938",
@@ -2009,7 +2010,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 23,
   "texkeys": [
    "Abbasi:2022uqr",
    "IceCube:2022ccm",
@@ -2055,6 +2055,7 @@
  },
  {
   "citation_count_without_self_citations": 32,
+  "citation_count": 53,
   "publication_info": [
    {
     "journal_volume": "10",
@@ -2067,7 +2068,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 53,
   "texkeys": [
    "IceCube:2022clp",
    "Smith:2022juk",
@@ -2118,6 +2118,7 @@
  },
  {
   "citation_count_without_self_citations": 77,
+  "citation_count": 110,
   "publication_info": [
    {
     "journal_volume": "939",
@@ -2131,7 +2132,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 110,
   "texkeys": [
    "Abbasi:2022whi",
    "IceCube:2022rlk",
@@ -2176,6 +2176,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 17,
   "publication_info": [
    {
     "journal_volume": "17",
@@ -2188,7 +2189,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 17,
   "texkeys": [
    "IceCube:2022dcd",
    "Abbasi:2022mqu"
@@ -2240,6 +2240,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 18,
   "publication_info": [
    {
     "journal_volume": "129",
@@ -2255,7 +2256,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 18,
   "texkeys": [
    "IceCube:2022shs",
    "IceCubeCollaboration:2022tso",
@@ -2310,6 +2310,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 6,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -2326,7 +2327,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 6,
   "texkeys": [
    "IceCube:2022wxw"
   ],
@@ -2360,6 +2360,7 @@
  },
  {
   "citation_count_without_self_citations": 16,
+  "citation_count": 43,
   "publication_info": [
    {
     "journal_volume": "82",
@@ -2373,7 +2374,6 @@
     "journal_title": "Eur.Phys.J.C"
    }
   ],
-  "citation_count": 43,
   "texkeys": [
    "IceCube:2022kff",
    "Abbasi:2022rsy"
@@ -2427,7 +2427,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 24,
+  "citation_count_without_self_citations": 25,
+  "citation_count": 40,
   "publication_info": [
    {
     "year": 2022
@@ -2444,7 +2445,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 39,
   "texkeys": [
    "IceCube:2022jpz",
    "Abbasi:2022ezt"
@@ -2493,6 +2493,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "EPS-HEP2021",
@@ -2509,7 +2510,6 @@
     "cnum": "C21-07-26"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2022cka"
   ],
@@ -2543,6 +2543,7 @@
  },
  {
   "citation_count_without_self_citations": 19,
+  "citation_count": 48,
   "publication_info": [
    {
     "journal_volume": "106",
@@ -2557,7 +2558,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 48,
   "texkeys": [
    "IceCubeCollaboration:2022tla",
    "IceCube:2022zhn",
@@ -2617,6 +2617,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 28,
   "publication_info": [
    {
     "journal_volume": "934",
@@ -2630,7 +2631,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 28,
   "texkeys": [
    "IceCube:2022osb",
    "ANTARES:2022pdr"
@@ -2697,6 +2697,7 @@
  },
  {
   "citation_count_without_self_citations": 30,
+  "citation_count": 47,
   "publication_info": [
    {
     "journal_volume": "129",
@@ -2711,7 +2712,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 47,
   "texkeys": [
    "IceCube:2022ubv"
   ],
@@ -2766,6 +2766,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 8,
   "publication_info": [
    {
     "journal_volume": "EPS-HEP2021",
@@ -2782,7 +2783,6 @@
     "cnum": "C21-07-26"
    }
   ],
-  "citation_count": 8,
   "texkeys": [
    "IceCube:2022pbe"
   ],
@@ -2816,6 +2816,7 @@
  },
  {
   "citation_count_without_self_citations": 218,
+  "citation_count": 398,
   "publication_info": [
    {
     "journal_volume": "928",
@@ -2829,7 +2830,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 398,
   "texkeys": [
    "Abbasi:2021qfz",
    "IceCube:2021uhz",
@@ -2874,6 +2874,7 @@
  },
  {
   "citation_count_without_self_citations": 34,
+  "citation_count": 60,
   "publication_info": [
    {
     "journal_volume": "106",
@@ -2887,7 +2888,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 60,
   "texkeys": [
    "IceCube:2021pgw",
    "Abbasi:2021jyg"
@@ -2940,6 +2940,7 @@
  },
  {
   "citation_count_without_self_citations": 78,
+  "citation_count": 109,
   "publication_info": [
    {
     "journal_volume": "105",
@@ -2954,7 +2955,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 109,
   "texkeys": [
    "IceCube:2021xzo",
    "Abbasi:2021hyp"
@@ -3008,6 +3008,7 @@
  },
  {
   "citation_count_without_self_citations": 35,
+  "citation_count": 66,
   "publication_info": [
    {
     "journal_volume": "18",
@@ -3030,7 +3031,6 @@
     "journal_title": "Nature Phys.S"
    }
   ],
-  "citation_count": 66,
   "texkeys": [
    "IceCube:2021tdn",
    "Abbasi:2021jvy"
@@ -3080,6 +3080,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3096,7 +3097,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021ilz"
   ],
@@ -3142,6 +3142,7 @@
  },
  {
   "citation_count_without_self_citations": 58,
+  "citation_count": 67,
   "publication_info": [
    {
     "journal_volume": "128",
@@ -3156,7 +3157,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 67,
   "texkeys": [
    "IceCube:2021eye"
   ],
@@ -3241,6 +3241,7 @@
  },
  {
   "citation_count_without_self_citations": 31,
+  "citation_count": 53,
   "publication_info": [
    {
     "journal_volume": "920",
@@ -3256,7 +3257,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 53,
   "texkeys": [
    "IceCube:2021slf"
   ],
@@ -3307,6 +3307,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 9,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3339,7 +3340,6 @@
     "cnum": "C21-05-18.1"
    }
   ],
-  "citation_count": 9,
   "texkeys": [
    "Abbasi:2021miz",
    "Iovine:2021sor"
@@ -3373,6 +3373,7 @@
  },
  {
   "citation_count_without_self_citations": 9,
+  "citation_count": 17,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3397,7 +3398,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 17,
   "texkeys": [
    "VERITAS:2021mjg",
    "Satalecka:2021ijb"
@@ -3469,6 +3469,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3491,7 +3492,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021blz",
    "Kang:2021quj"
@@ -3538,6 +3538,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 7,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3560,7 +3561,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 7,
   "texkeys": [
    "IceCube:2021okg",
    "Haungs:2021fjv"
@@ -3607,6 +3607,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 13,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3629,7 +3630,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 13,
   "texkeys": [
    "IceCube:2021htd"
   ],
@@ -3676,6 +3676,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 3,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3698,7 +3699,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 3,
   "texkeys": [
    "IceCube:2021zse",
    "Borowka:2021ctd"
@@ -3746,6 +3746,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 7,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3768,7 +3769,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 7,
   "texkeys": [
    "IceCube-Gen2:2021wka",
    "Shimizu:2021lrq"
@@ -3816,6 +3816,7 @@
  },
  {
   "citation_count_without_self_citations": 26,
+  "citation_count": 43,
   "publication_info": [
    {
     "journal_volume": "81",
@@ -3829,7 +3830,6 @@
     "journal_title": "Eur.Phys.J.C"
    }
   ],
-  "citation_count": 43,
   "texkeys": [
    "Bailly:2021dxn",
    "Authors:2021htl"
@@ -3874,6 +3874,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 9,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3896,7 +3897,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 9,
   "texkeys": [
    "IceCube:2021keu",
    "Robertson:2021yfz"
@@ -3944,6 +3944,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -3960,7 +3961,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "HAWC:2021rja",
    "Ayala:2021ptw"
@@ -4023,6 +4023,7 @@
  },
  {
   "citation_count_without_self_citations": 5,
+  "citation_count": 14,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4040,7 +4041,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 14,
   "texkeys": [
    "IceCube-Gen2:2021jce",
    "Coleman:2021zst"
@@ -4093,6 +4093,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 6,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4110,7 +4111,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 6,
   "texkeys": [
    "IceCube:2021oos"
   ],
@@ -4161,6 +4161,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 22,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4179,7 +4180,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 22,
   "texkeys": [
    "IceCube-Gen2:2021aek",
    "Schroeder:2021hrk"
@@ -4236,6 +4236,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4252,7 +4253,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021aen"
   ],
@@ -4298,6 +4298,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 6,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4320,7 +4321,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 6,
   "texkeys": [
    "IceCube:2021koo",
    "Villarreal:2021nlg"
@@ -4368,6 +4368,7 @@
  },
  {
   "citation_count_without_self_citations": 10,
+  "citation_count": 34,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4385,7 +4386,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 34,
   "texkeys": [
    "IceCube:2021umt"
   ],
@@ -4437,6 +4437,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4459,7 +4460,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "IceCube:2021vwl",
    "Lucarelli:2021kdv"
@@ -4506,6 +4506,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4522,7 +4523,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "IceCube:2021vlt"
   ],
@@ -4569,6 +4569,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4591,7 +4592,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021ltt",
    "Madsen:2021acx",
@@ -4641,6 +4641,7 @@
  },
  {
   "citation_count_without_self_citations": 6,
+  "citation_count": 10,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4663,7 +4664,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 10,
   "texkeys": [
    "IceCube:2021sog",
    "Jeong:2021chd"
@@ -4710,6 +4710,7 @@
  },
  {
   "citation_count_without_self_citations": 17,
+  "citation_count": 19,
   "publication_info": [
    {
     "conference_record": {
@@ -4718,7 +4719,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 19,
   "texkeys": [
    "IceCube:2021kuw"
   ],
@@ -4753,6 +4753,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 3,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4775,7 +4776,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 3,
   "texkeys": [
    "IceCube:2021ahz"
   ],
@@ -4821,6 +4821,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4843,7 +4844,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021kcv"
   ],
@@ -4889,6 +4889,7 @@
  },
  {
   "citation_count_without_self_citations": 6,
+  "citation_count": 43,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4911,7 +4912,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 43,
   "texkeys": [
    "IceCube:2021eij",
    "Anderson:2021bll"
@@ -4960,6 +4960,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -4982,7 +4983,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021wms",
    "Halliday:2021gbm"
@@ -5031,6 +5031,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 6,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5053,7 +5054,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 6,
   "texkeys": [
    "Abbasi:2021kjd",
    "McNally:2021gez"
@@ -5092,6 +5092,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 9,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5109,7 +5110,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 9,
   "texkeys": [
    "IceCube:2021gpn"
   ],
@@ -5162,6 +5162,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5178,7 +5179,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "IceCube:2021acr",
    "IceCubeandMultimessengerDiversityNetwork:2021mmo"
@@ -5230,6 +5230,7 @@
  },
  {
   "citation_count_without_self_citations": 5,
+  "citation_count": 10,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5252,7 +5253,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 10,
   "texkeys": [
    "IceCube:2021dvc",
    "Minh:2021opc"
@@ -5301,6 +5301,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5323,7 +5324,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021jfx",
    "Kang:2021kri"
@@ -5371,6 +5371,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 3,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5393,7 +5394,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 3,
   "texkeys": [
    "IceCube:2021wvc"
   ],
@@ -5439,6 +5439,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5461,7 +5462,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021trt",
    "Tonnis:2021tnx"
@@ -5509,6 +5509,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5531,7 +5532,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "IceCube:2021ogz",
    "OKeefe:2021bmb"
@@ -5579,6 +5579,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5601,7 +5602,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021tdt",
    "Peters:2021afm"
@@ -5650,6 +5650,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "conference_record": {
@@ -5658,7 +5659,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "Schmidt-Dencker:2021xmg"
   ],
@@ -5699,6 +5699,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5721,7 +5722,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021kmu",
    "Halve:2021zaz"
@@ -5769,6 +5769,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 13,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5786,7 +5787,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 13,
   "texkeys": [
    "IceCube:2021jmr",
    "Ganster:2021vqs"
@@ -5836,6 +5836,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 28,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5858,7 +5859,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 28,
   "texkeys": [
    "IceCube:2021ydy",
    "Oehler:2021qla"
@@ -5905,6 +5905,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5922,7 +5923,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021abh",
    "Nisa:2021zht"
@@ -5973,6 +5973,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 8,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -5990,7 +5991,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 8,
   "texkeys": [
    "IceCube:2021mdb",
    "Rack-Helleis:2021dty"
@@ -6038,6 +6038,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 13,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6060,7 +6061,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 13,
   "texkeys": [
    "IceCube:2021lmu",
    "Chirkin:2021gyv"
@@ -6108,6 +6108,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6130,7 +6131,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "IceCube:2021eth",
    "Hymon:2021tzs"
@@ -6178,6 +6178,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 7,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6195,7 +6196,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 7,
   "texkeys": [
    "IceCube:2021oiv"
   ],
@@ -6244,6 +6244,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 19,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6261,7 +6262,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 19,
   "texkeys": [
    "IceCube:2021ixw"
   ],
@@ -6310,6 +6310,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6327,7 +6328,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021oyo",
    "Pizzuto:2021jju"
@@ -6377,6 +6377,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 7,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6394,7 +6395,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 7,
   "texkeys": [
    "IceCube:2021ldz"
   ],
@@ -6445,6 +6445,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 9,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6462,7 +6463,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 9,
   "texkeys": [
    "IceCube:2021tuv",
    "Soldin:2021xpb"
@@ -6512,6 +6512,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6529,7 +6530,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021ads",
    "Veske:2021mjb"
@@ -6581,6 +6581,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6596,7 +6597,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021jhz"
   ],
@@ -6643,6 +6643,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 15,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6660,7 +6661,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 15,
   "texkeys": [
    "IceCube:2021ctg",
    "Mancina:2021zfu"
@@ -6707,6 +6707,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 12,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6724,7 +6725,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 12,
   "texkeys": [
    "IceCube:2021xhi",
    "Rongen:2021uyv"
@@ -6775,6 +6775,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 9,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6792,7 +6793,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 9,
   "texkeys": [
    "IceCube:2021wbi",
    "Bellenghi:2021ubp"
@@ -6843,6 +6843,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 17,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6860,7 +6861,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 17,
   "texkeys": [
    "IceCube:2021uwf",
    "Gualda:2021ymm"
@@ -6910,6 +6910,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6927,7 +6928,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021kxg",
    "Karl:2021xud"
@@ -6977,6 +6977,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 29,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -6994,7 +6995,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 29,
   "texkeys": [
    "IceCube:2021epf",
    "Dujmovic:2021tpr"
@@ -7045,6 +7045,7 @@
  },
  {
   "citation_count_without_self_citations": 10,
+  "citation_count": 17,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7062,7 +7063,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 17,
   "texkeys": [
    "IceCube:2021mzg",
    "Kontrimas:2021wyx"
@@ -7113,6 +7113,7 @@
  },
  {
   "citation_count_without_self_citations": 47,
+  "citation_count": 85,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7130,7 +7131,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 85,
   "texkeys": [
    "IceCube-Gen2:2021rkf",
    "Hallmann:2021kqk"
@@ -7180,6 +7180,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7197,7 +7198,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021qyj",
    "Deoskar:2021imr"
@@ -7247,6 +7247,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 13,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7264,7 +7265,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 13,
   "texkeys": [
    "IceCube:2021mbf",
    "Sclafani:2021sjn"
@@ -7314,6 +7314,7 @@
  },
  {
   "citation_count_without_self_citations": 2,
+  "citation_count": 19,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7331,7 +7332,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 19,
   "texkeys": [
    "IceCube:2021qnf",
    "Coleman:2021uhp"
@@ -7382,6 +7382,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7399,7 +7400,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021zfm",
    "Correa:2021nop"
@@ -7449,6 +7449,7 @@
  },
  {
   "citation_count_without_self_citations": 5,
+  "citation_count": 6,
   "publication_info": [
    {
     "journal_volume": "16",
@@ -7476,7 +7477,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 6,
   "texkeys": [
    "IceCubecollaboration2:2021zto",
    "IceCube:2021rmo"
@@ -7546,6 +7546,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7563,7 +7564,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube-Gen2:2021pdk",
    "Clark:2021uwb"
@@ -7615,6 +7615,7 @@
  },
  {
   "citation_count_without_self_citations": 11,
+  "citation_count": 13,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7632,7 +7633,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 13,
   "texkeys": [
    "IceCube-Gen2:2021tmd",
    "Omeliukh:2021vsp"
@@ -7683,6 +7683,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7700,7 +7701,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "IceCube:2021xps"
   ],
@@ -7750,6 +7750,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 3,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7767,7 +7768,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 3,
   "texkeys": [
    "IceCube:2021tep",
    "Ghadimi:2021btz"
@@ -7817,6 +7817,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 8,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7834,7 +7835,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 8,
   "texkeys": [
    "IceCube:2021imv"
   ],
@@ -7883,6 +7883,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7900,7 +7901,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021mpg",
    "Griswold:2021osi"
@@ -7951,6 +7951,7 @@
  },
  {
   "citation_count_without_self_citations": 12,
+  "citation_count": 14,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -7968,7 +7969,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 14,
   "texkeys": [
    "IceCube:2021oqh",
    "Sharma:2021xwd"
@@ -8018,6 +8018,7 @@
  },
  {
   "citation_count_without_self_citations": 6,
+  "citation_count": 12,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8035,7 +8036,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 12,
   "texkeys": [
    "IceCube-Gen2:2021qxw",
    "Basu:2021ueq"
@@ -8165,6 +8165,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 24,
   "publication_info": [
    {
     "journal_volume": "926",
@@ -8178,7 +8179,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 24,
   "texkeys": [
    "IceCube:2021waz",
    "ICECUBE:2021edr",
@@ -8226,6 +8226,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 7,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8248,7 +8249,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 7,
   "texkeys": [
    "IceCube:2021oxp",
    "Yu:2021rgp"
@@ -8296,6 +8296,7 @@
  },
  {
   "citation_count_without_self_citations": 51,
+  "citation_count": 73,
   "publication_info": [
    {
     "journal_volume": "104",
@@ -8310,7 +8311,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 73,
   "texkeys": [
    "IceCubeCollaboration:2021euf",
    "IceCube:2021abg",
@@ -8368,6 +8368,7 @@
  },
  {
   "citation_count_without_self_citations": 11,
+  "citation_count": 30,
   "publication_info": [
    {
     "journal_volume": "113",
@@ -8382,7 +8383,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 30,
   "texkeys": [
    "IceCube:2021ddq",
    "Abbasi:2021kft"
@@ -8435,6 +8435,7 @@
  },
  {
   "citation_count_without_self_citations": 200,
+  "citation_count": 322,
   "publication_info": [
    {
     "journal_volume": "591",
@@ -8462,7 +8463,6 @@
     "journal_title": "Nature"
    }
   ],
-  "citation_count": 322,
   "texkeys": [
    "IceCube:2021rpz"
   ],
@@ -8519,6 +8519,7 @@
  },
  {
   "citation_count_without_self_citations": 13,
+  "citation_count": 51,
   "publication_info": [
    {
     "journal_volume": "16",
@@ -8531,7 +8532,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 51,
   "texkeys": [
    "IceCube:2021oqo",
    "Abbasi:2021czc"
@@ -8584,6 +8584,7 @@
  },
  {
   "citation_count_without_self_citations": 43,
+  "citation_count": 127,
   "publication_info": [
    {
     "journal_volume": "16",
@@ -8594,7 +8595,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 127,
   "texkeys": [
    "Abbasi:2021ryj"
   ],
@@ -8673,6 +8673,7 @@
  },
  {
   "citation_count_without_self_citations": 7,
+  "citation_count": 23,
   "publication_info": [
    {
     "journal_volume": "103",
@@ -8684,7 +8685,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 23,
   "texkeys": [
    "IceCube:2021jwt",
    "Abbasi:2021vxg"
@@ -8736,6 +8736,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8752,7 +8753,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021cmo"
   ],
@@ -8786,6 +8786,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8802,7 +8803,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "IceCube:2021pue"
   ],
@@ -8836,6 +8836,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8852,7 +8853,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "IceCube:2021vxl"
   ],
@@ -8886,6 +8886,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8902,7 +8903,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021kod"
   ],
@@ -8936,6 +8936,7 @@
  },
  {
   "citation_count_without_self_citations": 7,
+  "citation_count": 12,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8952,7 +8953,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 12,
   "texkeys": [
    "Rea:2021hjd"
   ],
@@ -8978,6 +8978,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8994,7 +8995,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "IceCube:2021pgi"
   ],
@@ -9028,6 +9028,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 5,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -9044,7 +9045,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 5,
   "texkeys": [
    "IceCube:2021eqb"
   ],
@@ -9078,6 +9078,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 1,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -9094,7 +9095,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 1,
   "texkeys": [
    "IceCube:2021hhk"
   ],
@@ -9128,6 +9128,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 3,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -9144,7 +9145,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 3,
   "texkeys": [
    "Bailly:2021mei"
   ],
@@ -9170,6 +9170,7 @@
  },
  {
   "citation_count_without_self_citations": 1,
+  "citation_count": 2,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -9186,7 +9187,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 2,
   "texkeys": [
    "P-ONE:2021tqe",
    "Bailly:2021dgx"
@@ -9218,6 +9218,7 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -9234,7 +9235,6 @@
     "cnum": "C21-07-15"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "IceCube:2021qks",
    "Hill:2021zie"
@@ -9266,12 +9266,12 @@
  },
  {
   "citation_count_without_self_citations": 0,
+  "citation_count": 0,
   "publication_info": [
    {
     "year": 2021
    }
   ],
-  "citation_count": 0,
   "texkeys": [
    "Meighen-Berger:2021iab"
   ],
@@ -9293,6 +9293,7 @@
  },
  {
   "citation_count_without_self_citations": 9,
+  "citation_count": 47,
   "publication_info": [
    {
     "journal_volume": "266",
@@ -9306,7 +9307,6 @@
     "journal_title": "Comput.Phys.Commun."
    }
   ],
-  "citation_count": 47,
   "texkeys": [
    "IceCube:2020tcq",
    "Abbasi:2020mwj"
@@ -9360,6 +9360,7 @@
  },
  {
   "citation_count_without_self_citations": 13,
+  "citation_count": 43,
   "publication_info": [
    {
     "journal_volume": "910",
@@ -9373,7 +9374,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 43,
   "texkeys": [
    "IceCube:2020mzw",
    "Abbasi:2020aae"
@@ -9426,6 +9426,7 @@
  },
  {
   "citation_count_without_self_citations": 11,
+  "citation_count": 27,
   "publication_info": [
    {
     "journal_volume": "911",
@@ -9441,7 +9442,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 27,
   "texkeys": [
    "IceCube:2020nig",
    "Abbasi:2020dfi"
@@ -9493,6 +9493,7 @@
  },
  {
   "citation_count_without_self_citations": 6,
+  "citation_count": 22,
   "publication_info": [
    {
     "journal_volume": "01",
@@ -9505,7 +9506,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 22,
   "texkeys": [
    "IceCube:2020qls",
    "Abbasi:2020ddb"
@@ -9561,6 +9561,7 @@
  },
  {
   "citation_count_without_self_citations": 345,
+  "citation_count": 561,
   "publication_info": [
    {
     "journal_volume": "104",
@@ -9571,7 +9572,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 561,
   "texkeys": [
    "IceCube:2020wum",
    "Abbasi:2020jmh"
@@ -9619,6 +9619,7 @@
  },
  {
   "citation_count_without_self_citations": 57,
+  "citation_count": 100,
   "publication_info": [
    {
     "journal_volume": "104",
@@ -9631,7 +9632,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 100,
   "texkeys": [
    "IceCube:2020rnc",
    "Abbasi:2020luf"
@@ -9679,6 +9679,7 @@
  },
  {
   "citation_count_without_self_citations": 73,
+  "citation_count": 149,
   "publication_info": [
    {
     "journal_volume": "82",
@@ -9692,7 +9693,6 @@
     "journal_title": "Eur.Phys.J.C"
    }
   ],
-  "citation_count": 149,
   "texkeys": [
    "IceCube:2020fpi",
    "IceCube:2022lbo",
@@ -9752,6 +9752,7 @@
  },
  {
   "citation_count_without_self_citations": 5,
+  "citation_count": 22,
   "publication_info": [
    {
     "journal_volume": "906",
@@ -9763,7 +9764,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 22,
   "texkeys": [
    "AMONTeam:2020otr",
    "AyalaSolares:2021ene",
@@ -9825,6 +9825,7 @@
  },
  {
   "citation_count_without_self_citations": 548,
+  "citation_count": 904,
   "publication_info": [
    {
     "journal_volume": "48",
@@ -9834,7 +9835,6 @@
     "journal_title": "J.Phys.G"
    }
   ],
-  "citation_count": 904,
   "texkeys": [
    "IceCube-Gen2:2020qha",
    "Aartsen:2020fgd"
@@ -9886,6 +9886,7 @@
  },
  {
   "citation_count_without_self_citations": 13,
+  "citation_count": 26,
   "publication_info": [
    {
     "journal_volume": "103",
@@ -9895,7 +9896,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 26,
   "texkeys": [
    "IceCube:2020bsn",
    "Aartsen:2020hzn"
@@ -9947,6 +9947,7 @@
  },
  {
   "citation_count_without_self_citations": 31,
+  "citation_count": 61,
   "publication_info": [
    {
     "journal_volume": "102",
@@ -9955,7 +9956,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 61,
   "texkeys": [
    "IceCube:2020yct"
   ],
@@ -10007,6 +10007,7 @@
  },
  {
   "citation_count_without_self_citations": 59,
+  "citation_count": 107,
   "publication_info": [
    {
     "journal_volume": "102",
@@ -10016,7 +10017,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 107,
   "texkeys": [
    "IceCube:2020tka",
    "Aartsen:2020fwb"
@@ -10068,6 +10068,7 @@
  },
  {
   "citation_count_without_self_citations": 82,
+  "citation_count": 134,
   "publication_info": [
    {
     "journal_volume": "125",
@@ -10082,7 +10083,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 134,
   "texkeys": [
    "IceCube:2020phf",
    "Aartsen:2020iky"
@@ -10134,6 +10134,7 @@
  },
  {
   "citation_count_without_self_citations": 268,
+  "citation_count": 332,
   "publication_info": [
    {
     "journal_volume": "4",
@@ -10148,7 +10149,6 @@
     "journal_title": "Nature Astron."
    }
   ],
-  "citation_count": 332,
   "texkeys": [
    "P-ONE:2020ljt",
    "Agostini:2020aar"
@@ -10194,6 +10194,7 @@
  },
  {
   "citation_count_without_self_citations": 11,
+  "citation_count": 14,
   "publication_info": [
    {
     "journal_volume": "811",
@@ -10204,7 +10205,6 @@
     "journal_title": "Phys.Lett.B"
    }
   ],
-  "citation_count": 14,
   "texkeys": [
    "Meighen-Berger:2020eun"
   ],
@@ -10258,6 +10258,7 @@
  },
  {
   "citation_count_without_self_citations": 29,
+  "citation_count": 69,
   "publication_info": [
    {
     "journal_volume": "898",
@@ -10273,7 +10274,6 @@
     "journal_title": "Astrophys.J.Lett."
    }
   ],
-  "citation_count": 69,
   "texkeys": [
    "IceCube:2020xks",
    "Aartsen:2020mla"
@@ -10321,6 +10321,7 @@
  },
  {
   "citation_count_without_self_citations": 36,
+  "citation_count": 58,
   "publication_info": [
    {
     "journal_volume": "898",
@@ -10334,7 +10335,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 58,
   "texkeys": [
    "IceCube:2020svz",
    "Aartsen:2020eof"
@@ -10377,6 +10377,7 @@
  },
  {
   "citation_count_without_self_citations": 56,
+  "citation_count": 95,
   "publication_info": [
    {
     "journal_volume": "102",
@@ -10386,7 +10387,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 95,
   "texkeys": [
    "ANTARES:2020leh",
    "Aartsen:2020tdl"
@@ -10444,6 +10444,7 @@
  },
  {
   "citation_count_without_self_citations": 10,
+  "citation_count": 55,
   "publication_info": [
    {
     "journal_volume": "15",
@@ -10458,7 +10459,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 55,
   "texkeys": [
    "IceCube:2020nwx"
   ],
@@ -10505,6 +10505,7 @@
  },
  {
   "citation_count_without_self_citations": 241,
+  "citation_count": 397,
   "publication_info": [
    {
     "journal_volume": "125",
@@ -10517,7 +10518,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 397,
   "texkeys": [
    "IceCube:2020acn",
    "Aartsen:2020aqd"
@@ -10560,6 +10560,7 @@
  },
  {
   "citation_count_without_self_citations": 23,
+  "citation_count": 60,
   "publication_info": [
    {
     "journal_volume": "892",
@@ -10572,7 +10573,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 60,
   "texkeys": [
    "ANTARES:2020srt",
    "Aartsen:2020xpf"
@@ -10621,6 +10621,7 @@
  },
  {
   "citation_count_without_self_citations": 28,
+  "citation_count": 48,
   "publication_info": [
    {
     "journal_volume": "892",
@@ -10635,7 +10636,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 48,
   "texkeys": [
    "IceCube:2020gbx",
    "Aartsen:2020vir"
@@ -10680,6 +10680,7 @@
  },
  {
   "citation_count_without_self_citations": 12,
+  "citation_count": 16,
   "publication_info": [
    {
     "journal_volume": "ICRC2019",
@@ -10696,7 +10697,6 @@
     "cnum": "C19-07-24"
    }
   ],
-  "citation_count": 16,
   "texkeys": [
    "IceCube:2020wxa",
    "Renzi:2019drf"
@@ -10750,13 +10750,13 @@
  },
  {
   "citation_count_without_self_citations": 15,
+  "citation_count": 24,
   "publication_info": [
    {
     "pubinfo_freetext": "JCAP02(2021)025",
     "material": "publication"
    }
   ],
-  "citation_count": 24,
   "texkeys": [
    "IceCube:2019ubb",
    "Aartsen:2019avh"
@@ -10799,6 +10799,7 @@
  },
  {
   "citation_count_without_self_citations": 10,
+  "citation_count": 15,
   "publication_info": [
    {
     "journal_volume": "07",
@@ -10811,7 +10812,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 15,
   "texkeys": [
    "IceCube:2019yml",
    "Aartsen:2019xkn"
@@ -10858,6 +10858,7 @@
  },
  {
   "citation_count_without_self_citations": 57,
+  "citation_count": 87,
   "publication_info": [
    {
     "journal_volume": "101",
@@ -10867,7 +10868,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 87,
   "texkeys": [
    "IceCube-Gen2:2019fet",
    "Bezerra:2019dao"
@@ -10946,6 +10946,7 @@
  },
  {
   "citation_count_without_self_citations": 340,
+  "citation_count": 559,
   "publication_info": [
    {
     "journal_volume": "124",
@@ -10958,7 +10959,6 @@
     "journal_title": "Phys.Rev.Lett."
    }
   ],
-  "citation_count": 559,
   "texkeys": [
    "IceCube:2019cia",
    "Aartsen:2019fau"
@@ -11004,6 +11004,7 @@
  },
  {
   "citation_count_without_self_citations": 3,
+  "citation_count": 12,
   "publication_info": [
    {
     "journal_volume": "15",
@@ -11018,7 +11019,6 @@
     "journal_title": "JINST"
    }
   ],
-  "citation_count": 12,
   "texkeys": [
    "IceCube:2019yev",
    "Aartsen:2019fxp"
@@ -11067,6 +11067,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 4,
   "publication_info": [
    {
     "journal_volume": "ICRC2019",
@@ -11083,7 +11084,6 @@
     "cnum": "C19-07-24"
    }
   ],
-  "citation_count": 4,
   "texkeys": [
    "Meighen-Berger:2019lld"
   ],
@@ -11120,6 +11120,7 @@
  },
  {
   "citation_count_without_self_citations": 14,
+  "citation_count": 22,
   "publication_info": [
    {
     "journal_volume": "893",
@@ -11135,7 +11136,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 22,
   "texkeys": [
    "IceCube:2019xiu",
    "Aartsen:2019mbc"
@@ -11186,6 +11186,7 @@
  },
  {
   "citation_count_without_self_citations": 7,
+  "citation_count": 65,
   "publication_info": [
    {
     "journal_volume": "10",
@@ -11200,7 +11201,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 65,
   "texkeys": [
    "IceCube:2019lxi",
    "Aartsen:2019jcj"
@@ -11249,6 +11249,7 @@
  },
  {
   "citation_count_without_self_citations": 23,
+  "citation_count": 35,
   "publication_info": [
    {
     "journal_volume": "890",
@@ -11264,7 +11265,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 35,
   "texkeys": [
    "IceCube:2019acm",
    "Aartsen:2019wbt"
@@ -11308,6 +11308,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
+  "citation_count": 25,
   "publication_info": [
    {
     "journal_volume": "891",
@@ -11321,7 +11322,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 25,
   "texkeys": [
    "IceCube:2019scr",
    "Aartsen:2019sid"
@@ -11365,6 +11365,7 @@
  },
  {
   "citation_count_without_self_citations": 10,
+  "citation_count": 19,
   "publication_info": [
    {
     "journal_volume": "80",
@@ -11375,7 +11376,6 @@
     "journal_title": "Eur.Phys.J.C"
    }
   ],
-  "citation_count": 19,
   "texkeys": [
    "IceCube:2019lus",
    "Amole:2019coq"
@@ -11433,6 +11433,7 @@
  },
  {
   "citation_count_without_self_citations": 12,
+  "citation_count": 15,
   "publication_info": [
    {
     "conference_record": {
@@ -11441,7 +11442,6 @@
     "cnum": "C19-07-24"
    }
   ],
-  "citation_count": 15,
   "texkeys": [
    "IceCube:2019xdf",
    "Aartsen:2019kpk"
@@ -11510,6 +11510,7 @@
  },
  {
   "citation_count_without_self_citations": 64,
+  "citation_count": 112,
   "publication_info": [
    {
     "journal_volume": "886",
@@ -11524,7 +11525,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 112,
   "texkeys": [
    "IceCube:2019lzm",
    "Aartsen:2019epb"
@@ -11571,6 +11571,7 @@
  },
  {
   "citation_count_without_self_citations": 166,
+  "citation_count": 256,
   "publication_info": [
    {
     "journal_volume": "100",
@@ -11582,7 +11583,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 256,
   "texkeys": [
    "IceCube:2019hmk"
   ],
@@ -11632,6 +11632,7 @@
  },
  {
   "citation_count_without_self_citations": 37,
+  "citation_count": 59,
   "publication_info": [
    {
     "journal_volume": "80",
@@ -11642,7 +11643,6 @@
     "journal_title": "Eur.Phys.J.C"
    }
   ],
-  "citation_count": 59,
   "texkeys": [
    "IceCube:2019dyb",
    "Aartsen:2019eht",
@@ -11691,6 +11691,7 @@
  },
  {
   "citation_count_without_self_citations": 4,
+  "citation_count": 7,
   "publication_info": [
    {
     "journal_volume": "116",
@@ -11702,7 +11703,6 @@
     "journal_title": "Astropart.Phys."
    }
   ],
-  "citation_count": 7,
   "texkeys": [
    "IceCube:2019ndt",
    "Aartsen:2019ono"
@@ -11750,6 +11750,7 @@
  },
  {
   "citation_count_without_self_citations": 77,
+  "citation_count": 120,
   "publication_info": [
    {
     "journal_volume": "880",
@@ -11762,7 +11763,6 @@
     "journal_title": "Astrophys.J."
    }
   ],
-  "citation_count": 120,
   "texkeys": [
    "Fermi-LAT:2019hte",
    "Aartsen:2019gxs"
@@ -11816,6 +11816,7 @@
  },
  {
   "citation_count_without_self_citations": 17,
+  "citation_count": 33,
   "publication_info": [
    {
     "journal_volume": "626",
@@ -11828,7 +11829,6 @@
     "journal_title": "Astron.Astrophys."
    }
   ],
-  "citation_count": 33,
   "texkeys": [
    "Pan-STARRS:2019szg",
    "Kankare:2019bzi"
@@ -11881,6 +11881,7 @@
  },
  {
   "citation_count_without_self_citations": 118,
+  "citation_count": 213,
   "publication_info": [
    {
     "journal_volume": "99",
@@ -11890,7 +11891,6 @@
     "journal_title": "Phys.Rev.D"
    }
   ],
-  "citation_count": 213,
   "texkeys": [
    "IceCube:2019dqi",
    "Aartsen:2019tjl"
@@ -11932,6 +11932,7 @@
  },
  {
   "citation_count_without_self_citations": 42,
+  "citation_count": 64,
   "publication_info": [
    {
     "journal_volume": "02",
@@ -11944,7 +11945,6 @@
     "journal_title": "JCAP"
    }
   ],
-  "citation_count": 64,
   "texkeys": [
    "Borexino:2018pev",
    "Agostini:2018fnx"
