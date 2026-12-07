@@ -18,7 +18,7 @@
  "Harvard-Neutrino/prometheus": {
   "stargazers_count": 26,
   "forks_count": 18,
-  "pushed_at": "2026-11-05T16:11:25Z",
+  "pushed_at": "2026-12-01T09:22:50Z",
   "html_url": "https://github.com/Harvard-Neutrino/prometheus",
   "description": "A Python-based package for simulating neutrino telescopes.",
   "latest_release": null
@@ -57,8 +57,8 @@
  },
  "MeighenBergerS/jc-ppi": {
   "stargazers_count": 1,
-  "forks_count": 0,
-  "pushed_at": "2026-11-20T21:52:05Z",
+  "forks_count": 1,
+  "pushed_at": "2026-12-04T21:29:54Z",
   "html_url": "https://github.com/MeighenBergerS/jc-ppi",
   "description": "Iowa Particles & Plots Journal Club",
   "latest_release": null
