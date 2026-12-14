@@ -1,5 +1,15 @@
 [
  {
+  "id": "2612.15834",
+  "title": "Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes",
+  "published": "2026-12-09",
+  "authors": [
+   "Matheus Hostert",
+   "Stephan A. Meighen-Berger",
+   "Linyan Wan"
+  ]
+ },
+ {
   "id": "2611.26418",
   "title": "Future avenues for precision oscillation measurements with compact movable reactors",
   "published": "2026-11-19",
@@ -539,17 +549,6 @@
    "Jan-Henrik Schmidt-Dencker",
    "Stephan Meighen-Berger",
    "Christian Haack"
-  ]
- },
- {
-  "id": "2107.06968",
-  "title": "The IceCube-Gen2 Collaboration -- Contributions to the 37th International Cosmic Ray Conference (ICRC2021)",
-  "published": "2021-07-14",
-  "authors": [
-   "IceCube-Gen2 Collaboration",
-   " :",
-   "R. Abbasi",
-   "et al."
   ]
  }
 ]

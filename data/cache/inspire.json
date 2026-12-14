@@ -3,6 +3,38 @@
   "citation_count_without_self_citations": 0,
   "citation_count": 0,
   "texkeys": [
+   "Hostert:2026xbt"
+  ],
+  "control_number": 3240928,
+  "titles": [
+   {
+    "source": "arXiv",
+    "title": "Towards Inclusive Nucleon and Dinucleon Decay Searches with Neutrino Telescopes"
+   }
+  ],
+  "arxiv_eprints": [
+   {
+    "categories": [
+     "hep-ph"
+    ],
+    "value": "2612.15834"
+   }
+  ],
+  "author_count": 3,
+  "earliest_date": "2026-12-09",
+  "document_type": [
+   "article"
+  ],
+  "authors": [
+   "Hostert, Matheus",
+   "Meighen-Berger, Stephan A.",
+   "Wan, Linyan"
+  ]
+ },
+ {
+  "citation_count_without_self_citations": 0,
+  "citation_count": 0,
+  "texkeys": [
    "Hostert:2026nor"
   ],
   "control_number": 3231416,
@@ -109,8 +141,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 0,
-  "citation_count": 1,
+  "citation_count_without_self_citations": 1,
+  "citation_count": 2,
   "texkeys": [
    "Arguelles:2026rjr"
   ],
@@ -151,14 +183,40 @@
  {
   "citation_count_without_self_citations": 2,
   "citation_count": 2,
+  "publication_info": [
+   {
+    "journal_volume": "114",
+    "artid": "123020",
+    "material": "publication",
+    "year": 2026,
+    "journal_record": {
+     "$ref": "https://inspirehep.net/api/journals/1613970"
+    },
+    "journal_issue": "12",
+    "journal_title": "Phys.Rev.D"
+   }
+  ],
   "texkeys": [
    "Meighen-Berger:2026idy"
   ],
-  "control_number": 3176253,
+  "refereed": true,
   "titles": [
+   {
+    "source": "APS",
+    "title": "Dark matter energy exchange in stars orbiting supermassive black holes"
+   },
    {
     "source": "arXiv",
     "title": "Dark matter energy exchange in stars orbiting supermassive black holes"
+   }
+  ],
+  "author_count": 6,
+  "control_number": 3176253,
+  "dois": [
+   {
+    "material": "publication",
+    "source": "APS",
+    "value": "10.1103/2ghs-4mk6"
    }
   ],
   "arxiv_eprints": [
@@ -170,7 +228,6 @@
     "value": "2607.00840"
    }
   ],
-  "author_count": 6,
   "earliest_date": "2026-07-01",
   "document_type": [
    "article"
@@ -392,8 +449,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 4,
-  "citation_count": 5,
+  "citation_count_without_self_citations": 5,
+  "citation_count": 6,
   "publication_info": [
    {
     "pubinfo_freetext": "JCAP10(2025)093",
@@ -741,8 +798,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 303,
-  "citation_count": 523,
+  "citation_count_without_self_citations": 305,
+  "citation_count": 525,
   "publication_info": [
    {
     "journal_volume": "380",
@@ -812,7 +869,7 @@
  },
  {
   "citation_count_without_self_citations": 8,
-  "citation_count": 19,
+  "citation_count": 20,
   "publication_info": [
    {
     "journal_volume": "304",
@@ -1660,8 +1717,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 504,
-  "citation_count": 796,
+  "citation_count_without_self_citations": 505,
+  "citation_count": 798,
   "publication_info": [
    {
     "journal_volume": "378",
@@ -1930,7 +1987,7 @@
  },
  {
   "citation_count_without_self_citations": 27,
-  "citation_count": 45,
+  "citation_count": 46,
   "publication_info": [
    {
     "journal_volume": "938",
@@ -2054,8 +2111,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 32,
-  "citation_count": 53,
+  "citation_count_without_self_citations": 33,
+  "citation_count": 54,
   "publication_info": [
    {
     "journal_volume": "10",
@@ -2239,8 +2296,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 8,
-  "citation_count": 18,
+  "citation_count_without_self_citations": 9,
+  "citation_count": 19,
   "publication_info": [
    {
     "journal_volume": "129",
@@ -2251,8 +2308,8 @@
     "journal_record": {
      "$ref": "https://inspirehep.net/api/journals/1214495"
     },
-    "journal_issue": "15",
     "page_start": "15",
+    "journal_issue": "15",
     "journal_title": "Phys.Rev.Lett."
    }
   ],
@@ -2939,8 +2996,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 78,
-  "citation_count": 109,
+  "citation_count_without_self_citations": 79,
+  "citation_count": 110,
   "publication_info": [
    {
     "journal_volume": "105",
@@ -3816,7 +3873,7 @@
  },
  {
   "citation_count_without_self_citations": 26,
-  "citation_count": 43,
+  "citation_count": 44,
   "publication_info": [
    {
     "journal_volume": "81",
@@ -4889,7 +4946,7 @@
  },
  {
   "citation_count_without_self_citations": 6,
-  "citation_count": 43,
+  "citation_count": 44,
   "publication_info": [
    {
     "journal_volume": "ICRC2021",
@@ -8434,8 +8491,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 200,
-  "citation_count": 322,
+  "citation_count_without_self_citations": 202,
+  "citation_count": 324,
   "publication_info": [
    {
     "journal_volume": "591",
@@ -9824,8 +9881,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 548,
-  "citation_count": 904,
+  "citation_count_without_self_citations": 551,
+  "citation_count": 909,
   "publication_info": [
    {
     "journal_volume": "48",
@@ -10133,8 +10190,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 268,
-  "citation_count": 332,
+  "citation_count_without_self_citations": 269,
+  "citation_count": 334,
   "publication_info": [
    {
     "journal_volume": "4",
@@ -10504,8 +10561,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 241,
-  "citation_count": 397,
+  "citation_count_without_self_citations": 242,
+  "citation_count": 398,
   "publication_info": [
    {
     "journal_volume": "125",
@@ -10910,7 +10967,7 @@
  },
  {
   "citation_count_without_self_citations": 71,
-  "citation_count": 88,
+  "citation_count": 89,
   "texkeys": [
    "IceCube:2019pna",
    "Aartsen:2019swn"
@@ -11570,8 +11627,8 @@
   ]
  },
  {
-  "citation_count_without_self_citations": 166,
-  "citation_count": 256,
+  "citation_count_without_self_citations": 167,
+  "citation_count": 257,
   "publication_info": [
    {
     "journal_volume": "100",
