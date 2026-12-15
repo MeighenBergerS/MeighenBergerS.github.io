@@ -29,8 +29,8 @@ themes:
     highlights:
       - paper: Beacom:2026mys
         result: Sub-GeV atmospheric neutrinos give competitive sensitivity to the CP-violating phase, independent of accelerator systematics.
-      - paper: Meighen-Berger:2023xpr
-        result: JUNO can be the first experiment to see atmospheric $\nu_\tau$ appearance, via sub-GeV neutral-current interactions.
+      - paper: Hostert:2026nor
+        result: A compact reactor moved between two spots near JUNO could improve its precision on $\theta_{13}$ by a factor of three to four.
       - paper: Meighen-Berger:2024xbx
         result: Neutral-current detection on argon substantially extends DUNE's solar neutrino reach.
       - paper: Meighen-Berger:2025pcq
@@ -48,12 +48,14 @@ themes:
       direction uses the very existence of ultrahigh-energy cosmic rays as a probe of
       dark matter-nucleon interactions.
     highlights:
+      - paper: Hostert:2026xbt
+        result: Neutrino telescopes could search for nucleon decay without targeting one decay mode, reaching lifetimes of up to $10^{33}$ years.
+      - paper: Meighen-Berger:2026idy
+        result: In a dense dark matter spike around the Galaxy's black hole, the energy exchanged with a passing star can match the star's own luminosity.
       - paper: Meighen-Berger:2025hrq
         result: The observed UHECR spectrum constrains dark matter-nucleon scattering, since that scattering would spoil cosmic-ray acceleration.
       - paper: Robles:2024tdh
         result: Water Cherenkov detectors can probe dark matter captured in Jupiter, reaching beyond direct-detection experiments.
-      - paper: Meighen-Berger:2020eun
-        result: First neutrino-telescope limits on long-lived staus, competitive with collider searches.
 
   - id: tools
     supporting: true

@@ -36,21 +36,21 @@ highlights:
     result: Sub-GeV atmospheric neutrinos give Hyper-K and DUNE a measurement of the CP-violating phase that is independent of accelerator systematics.
     figure: img/highlights/cp-phase.jpg
     alt: Oscillogram of the appearance probability versus neutrino energy and zenith angle, with the analysis region of interest marked.
-  - paper: Meighen-Berger:2023xpr
-    title: $\nu_\tau$ appearance in JUNO
-    result: A new neutral-current signature lets JUNO observe atmospheric $\nu_\tau$ appearance at 5$\sigma$, at energies no other experiment reaches.
-    figure: img/highlights/juno-tau.png
-    alt: Bar chart of expected significance. JUNO reaches 5 sigma in five years, above KamLAND, SK, DeepCore and IceCube.
+  - paper: Hostert:2026xbt
+    title: Nucleon decay in neutrino telescopes
+    result: Each modern optical module can act as a small detector for nucleon decay. Together they could reach lifetimes of up to $10^{33}$ years without targeting one decay mode.
+    figure: img/news/nucleon-decay-module.png
+    alt: Sketch of one spherical optical module. Light from a nearby nucleon decay reaches many of its sensors at once, while radioactive potassium in seawater lights only one or a few.
+  - paper: Meighen-Berger:2026idy
+    title: Dark matter around the Galaxy's black hole
+    result: Stars on tight orbits plunge through a possible dark matter spike. The energy they exchange with it can match their own luminosity.
+    figure: img/news/smbh-stars.jpg
+    alt: Sketch of the stars S2 and S4714 on elongated orbits around the black hole Sagittarius A*, inside a dense cloud of dark matter.
   - paper: Meighen-Berger:2025hrq
     title: Dark matter from cosmic-ray accelerators
     result: The existence of ultrahigh-energy cosmic rays constrains dark matter-proton scattering, probing sub-GeV masses that direct detection cannot reach.
     figure: img/highlights/uhecr-dm.png
     alt: Exclusion plot of the dark matter-proton cross section versus dark matter mass, with the new NGC 1068 and Milky Way bounds.
-  - paper: Lazar:2023rol
-    title: Prometheus, open neutrino-telescope simulation
-    result: The first public end-to-end simulation for neutrino telescopes in ice and water, now a community baseline.
-    figure: img/highlights/prometheus.png
-    alt: Diagram of the Prometheus simulation chain from particle injection through propagation and light yield to photon detection.
 
 # One-paragraph version (CV page and fallback).
 bio: >-
