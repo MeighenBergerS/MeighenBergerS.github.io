@@ -30,6 +30,7 @@ SELF = "Meighen-Berger"
 SUPERVISION_LEVELS = ("phd", "masters", "junior")  # keys of `supervision` in teaching.yml
 SMALL_AUTHOR_LIST = 10  # "small-author-list works": fewer than this many authors
 REVIEW_MAX_AUTHORS = 30  # unlisted papers below this author count are flagged for review
+HIGHLIGHT_MAX_AGE_DAYS = 730  # home-page highlights with an older paper are flagged for review
 
 
 def load(name):
@@ -424,7 +425,7 @@ def render_string(text, ctx):
     return jinja2.Template(text).render(**ctx) if text and "{{" in text else text
 
 
-def review_report(papers, missing):
+def review_report(papers, missing, highlights=()):
     lines = ["# Needs review", ""]
     todo = [p for p in papers if p["recid"] and not p["curated"] and not p["hidden"] and not p["experiment"]
             and p["author_count"] <= REVIEW_MAX_AUTHORS and p["status"] != "thesis"]
@@ -448,6 +449,12 @@ def review_report(papers, missing):
     if stale:
         lines += ["Accepted papers now with a journal on INSPIRE (remove `accepted` in `data/papers.yml`):", ""]
         lines += [f"- [ ] `{p['key']}` {p['journal']}" for p in stale]
+        lines.append("")
+    cutoff = (dt.date.today() - dt.timedelta(days=HIGHLIGHT_MAX_AGE_DAYS)).isoformat()
+    old = [h["paper_obj"] for h in highlights if h["paper_obj"] and str(h["paper_obj"]["date"]) < cutoff]
+    if old:
+        lines += ["Home-page highlights with a paper over two years old (swap or keep, `highlights` in `data/profile.yml`):", ""]
+        lines += [f"- [ ] `{p['key']}` ({p['date']}) {p['title']}" for p in old]
         lines.append("")
     if missing:
         lines += ["Keys in `data/papers.yml` with no matching record:", ""]
@@ -651,7 +658,7 @@ def main():
                                  f"data/teaching.yml `supervision` says {ctx['teaching']['supervision'][lvl]}; make them agree")
         build_cv(ctx, BUILD / "cv-private", private)
 
-    report = review_report(papers, missing)
+    report = review_report(papers, missing, profile.get("highlights") or [])
     (BUILD / "review.md").write_text(report)
     if report:
         print(f"review: {report.count('- [ ]')} item(s) need attention -> build/review.md")
