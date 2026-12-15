@@ -29,6 +29,11 @@
 #                 The build asks you to remove it once INSPIRE has the journal.
 
 papers:
+  Hostert:2026xbt:
+    roles: [wrote, idea]
+    status: preprint
+    themes: [bsm]
+
   Hostert:2026nor:
     roles: [wrote]
     details: Built the simulations and performed the analyses
@@ -50,7 +55,6 @@ papers:
 
   Meighen-Berger:2026idy:
     roles: [wrote, idea]
-    accepted: {journal: Phys. Rev. D, doi: 10.1103/2ghs-4mk6}
     themes: [bsm]
 
   Meighen-Berger:2025hrq:
