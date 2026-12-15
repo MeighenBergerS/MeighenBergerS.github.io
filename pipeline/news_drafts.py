@@ -166,6 +166,11 @@ def figures(files, tex, out_dir):
                 img = Image.open(io.BytesIO(data))
                 img.thumbnail((1100, 1100))
             path = out_dir / f"fig-{i}.png"
+            if img.mode in ("RGBA", "LA", "PA") or "transparency" in img.info:
+                # A plain convert("RGB") turns transparent areas black.
+                rgba = img.convert("RGBA")
+                img = Image.new("RGBA", rgba.size, "white")
+                img.alpha_composite(rgba)
             img.convert("RGB").save(path, optimize=True)
             rendered.append((path.name, Path(name).name))
         except Exception as exc:  # a broken figure should not stop the draft
