@@ -40,10 +40,11 @@ software:
     logo: img/software/prometheus.png
     tagline: Open-source, end-to-end simulation framework for neutrino telescopes.
     description: >-
-      Generates events and detection-module photon hits for user-defined detector
-      geometries in water or ice. Lead developer and current maintainer. Released
-      publicly (Comput. Phys. Commun. 2024) and adopted as a community baseline,
-      including for the NuBench event-reconstruction benchmark.
+      Generates events and photon hits for user-defined detector geometries in water or
+      ice, and models the digitized response of multi-PMT optical modules. Lead
+      developer and current maintainer. Released publicly (Comput. Phys. Commun. 2024)
+      and adopted as a community baseline, including for the NuBench
+      event-reconstruction benchmark.
     cv: >-
       Open-source, end-to-end simulation of neutrino telescopes in water or ice
       (Comput. Phys. Commun. 2024). A community baseline and the source of the NuBench
