@@ -134,12 +134,6 @@ papers:
     lead: false
     themes: [tools]
 
-  Meighen-Berger:2019cxt:
-    roles: [wrote, idea]
-    themes: [tools]
-    status: preprint
-    cv: false
-
   Li:2026jgr:
     roles: [mentored]
     themes: [side]
@@ -153,6 +147,8 @@ hidden:
   # Journal version of Meighen-Berger:2025pcq (Phys. Rev. D, retitled), which
   # INSPIRE filed as a separate record. Remove once INSPIRE merges the two.
   - Meighen-Berger:2026vey
+  # Withdrawn from arXiv in 2019. The work is in chapter 4 of the PhD thesis.
+  - Meighen-Berger:2019cxt
 
 # Experimental (collaboration) papers get their own section, grouped by experiment.
 # A paper's experiment is the first entry of `order` found in its INSPIRE
