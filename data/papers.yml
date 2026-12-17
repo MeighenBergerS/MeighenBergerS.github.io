@@ -20,10 +20,9 @@
 #   themes:       ids from research.yml
 #   status:       override sub/pub/proc/preprint (normally derived from INSPIRE);
 #                 preprint = arXiv only, not submitted anywhere
-#   cv:           false -> on the website only, not in the CV list. Proceedings
-#                 (status proc) are never in the topic groups of the CV. Those
-#                 with `mentored` appear in their own group, "Proceedings by
-#                 students I mentored".
+#   cv:           false -> not among the selected publications in the CV. It stays on the
+#                 website and in the full publication list. Keep the selection at about
+#                 ten papers: set it on a paper when a new one replaces it.
 #   accepted:     {journal: Phys. Rev. D, doi: 10.1103/...} for a paper accepted
 #                 before INSPIRE lists the journal; shown as published (accepted).
 #                 The build asks you to remove it once INSPIRE has the journal.
@@ -47,6 +46,7 @@ papers:
   Arguelles:2026rjr:
     details: Developed the production of neutrinos from $pp$ and $p\gamma$ interactions
     themes: [bsm]
+    cv: false
 
   Beacom:2026mys:
     roles: [wrote, idea, mentored]
@@ -64,6 +64,7 @@ papers:
   Orsoe:2025yru:
     details: Wrote the simulation code and generated the public data sets
     themes: [tools]
+    cv: false
 
   Meighen-Berger:2025pcq:
     roles: [wrote, idea]
@@ -76,15 +77,18 @@ papers:
     title: Toward measuring the low-energy cosmic-ray spectrum with next-generation neutrino detectors
     doi: 10.1103/bk55-z2mq
     themes: [neutrino]
+    cv: false
 
   Bhattacharjee:2025iip:
     details: Worked on the neutrino calculations and predictions
     themes: [bsm]
+    cv: false
 
   Robles:2024tdh:
     roles: [wrote]
     details: Developed the neutrino calculations and sensitivities
     themes: [bsm]
+    cv: false
 
   Meighen-Berger:2024xbx:
     roles: [wrote, idea]
@@ -103,19 +107,23 @@ papers:
     roles: [wrote]
     details: Developed the training data set
     themes: [tools]
+    cv: false
 
   Desai:2023zsb:
     roles: [wrote, idea, mentored]
     themes: [bsm]
+    cv: false
 
   meighen2021bioluminescence:
     roles: [wrote, idea, mentored]
     themes: [side]
     status: preprint
+    cv: false
 
   P-ONE:2020ljt:
     details: Calculated neutrino veto and estimated stau sensitivity
     themes: [bsm]
+    cv: false
 
   Meighen-Berger:2020eun:
     roles: [wrote, idea]
@@ -124,6 +132,7 @@ papers:
   Agostini:2018fnx:
     details: Calculated the atmospheric flux variations
     themes: [tools]
+    cv: false
 
   Meighen-Berger:2021hka:
     roles: [wrote, idea]
@@ -134,19 +143,23 @@ papers:
   Schmidt-Dencker:2021xmg:
     roles: [mentored]
     themes: [bsm]
+    cv: false
 
   Meighen-Berger:2019lld:
     roles: [wrote, idea, mentored]
     lead: false
     themes: [tools]
+    cv: false
 
   Li:2026jgr:
     roles: [mentored]
     themes: [side]
+    cv: false
 
   Pollmann:2021epj:
     details: Wrote one of the numerical models
     themes: [side]
+    cv: false
 
 # Papers you deliberately leave off the curated list (silences the review report).
 hidden:
