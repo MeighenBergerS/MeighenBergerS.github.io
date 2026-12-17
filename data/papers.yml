@@ -68,7 +68,13 @@ papers:
   Meighen-Berger:2025pcq:
     roles: [wrote, idea]
     lead: true
-    accepted: {journal: Phys. Rev. D, doi: 10.1103/bk55-z2mq}
+    # Published, but INSPIRE keeps the journal version as a separate record (see `hidden`).
+    # The BibTeX entry is in papers_extra.bib. Remove both once INSPIRE merges the two.
+    status: pub
+    journal: Phys. Rev. D 114 (2026) 083058
+    venue: Phys. Rev. D, 2026
+    title: Toward measuring the low-energy cosmic-ray spectrum with next-generation neutrino detectors
+    doi: 10.1103/bk55-z2mq
     themes: [neutrino]
 
   Bhattacharjee:2025iip:
